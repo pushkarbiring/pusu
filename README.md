@@ -32,3 +32,7 @@ iwr https://pushkarbiring.com/pusu/install.ps1 -OutFile $env:TEMP\pusu-rm.ps1; &
 ```bash
 curl -fsSL https://pushkarbiring.com/pusu/install.sh | bash -s -- --uninstall
 ```
+
+## License
+
+Released under the [Pusu Personal Use License (PPUL v1.0)](./LICENSE.md).
