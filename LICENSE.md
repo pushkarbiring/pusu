@@ -50,4 +50,4 @@ https://www.pushkarbiring.com
 
 ---
 
-Pusu is created and maintained by Pushkar Biring.
+Pusu is created and maintained by [Pushkar Biring](https://github.com/pushkarbiring/pushkarbiring).
