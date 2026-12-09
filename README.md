@@ -35,4 +35,4 @@ curl -fsSL https://pushkarbiring.com/pusu/install.sh | bash -s -- --uninstall
 
 ## License
 
-Released under the [Pusu Personal Use License (PPUL v1.0)](./LICENSE.md).
+Released under the [Pusu Personal Use License (PPUL v1.0.0)](./LICENSE.md).
