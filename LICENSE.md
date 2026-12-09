@@ -1,6 +1,6 @@
 # Pusu Personal Use License (PPUL)
 
-**Version 1.0**  
+**Version 1.0.0**  
 Copyright © 2026 Pushkar Biring. All rights reserved.
 
 ## 1. Permission to Use
@@ -50,4 +50,4 @@ https://www.pushkarbiring.com
 
 ---
 
-Pusu is created and maintained by [Pushkar Biring](https://github.com/pushkarbiring/pushkarbiring).
+Pusu is created and maintained by [Pushkar Biring](https://github.com/pushkarbiring).
